@@ -1,31 +1,7 @@
+taking occasional breaks for the sake of my mental well-being, primarily due to recurring depressive episodes 
+<br><br>
+i won’t be as active, but i’ll try to make time for some of my friends, particularly those whom i haven’t added on any platforms.
 
-
-<p align="center">
-  
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://rentry.co/sceoul">
-    <img 
-      src="https://github.com/user-attachments/assets/0435a3bd-9813-4ec9-bfba-c2cbbd337bb3"
-      width="85"
-      alt="tempestuous"
-    >
-  </a>
-  
-  <a href="https://sceoul.straw.page/">
-    <img 
-      src="https://github.com/user-attachments/assets/c1a38cad-b917-4827-8fad-04950df89021"
-      width="75"
-      alt="tempestuous"
-    >
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31z7y23exkyvthttazg65fswoo5m&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=707070&bar_color_cover=true" alt="Spotify GitHub Profile" />
-  </a>
-</p>
+in case anybody needs to reach me for whatever reason:<br>
+— @riseblake on discord
+<br><br>or, if you prefer, you can simply leave me a message through either my [ata](https://sceoul.atabook.org) or [straw](https://sceoul.straw.page)
