@@ -1,9 +1,1 @@
-dec. 16, 2026
-
-hiatus
-
-in case any of you nerds feel like reaching out, my inbox will remain open to everyone. i’ll get back to you whenever i’m able to.
-
-@riseblake on discord<br>or, if you prefer, you can simply leave me a message through either my [atabook](https://sceoul.atabook.org) or [strawpage](https://sceoul.straw.page). 
-
-so long, losers
+Ok that was weird🥺 hit a jig to let em know u chill #hiatus @riseblake on discord<br><img width="1200" height="1200" alt="IMG_3786" src="https://github.com/user-attachments/assets/28066958-914e-463d-9be1-53625d761f3d" />
