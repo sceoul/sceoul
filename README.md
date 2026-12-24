@@ -1,6 +1,6 @@
 
 <div align="center">
-songs of solomon 8:6-7. with you, all the way to the grave.
+songs of solomon 8:6-7
   <br><br>
   <img
     src="https://github.com/user-attachments/assets/86484d1f-17dd-4d4c-aa7a-732a01699590"
